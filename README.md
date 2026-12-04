@@ -24,7 +24,7 @@
 
 | 📦 Public Repositories | ⭐ Total Stars Earned | 🍴 Total Forks | 📅 Tracked Since |
 |:---:|:---:|:---:|:---:|
-| **12** | **16** | **0** | **2023-12-12** |
+| **11** | **16** | **0** | **2023-12-12** |
 
 </div>
 
@@ -42,13 +42,13 @@
 **Codebase Language Distribution**  
 | Language | Distribution | Share |
 |:---|:---:|---:|
-| `TypeScript` | `█████░░░░░` | 54.9% |
-| `Python` | `████░░░░░░` | 37.2% |
-| `JavaScript` | `░░░░░░░░░░` | 3.3% |
-| `CSS` | `░░░░░░░░░░` | 2.0% |
-| `HTML` | `░░░░░░░░░░` | 1.1% |
-| `PLpgSQL` | `░░░░░░░░░░` | 0.8% |
-| `PowerShell` | `░░░░░░░░░░` | 0.3% |
+| `TypeScript` | `██████░░░░` | 56.3% |
+| `Python` | `████░░░░░░` | 35.5% |
+| `JavaScript` | `░░░░░░░░░░` | 3.9% |
+| `CSS` | `░░░░░░░░░░` | 2.3% |
+| `PLpgSQL` | `░░░░░░░░░░` | 1.0% |
+| `HTML` | `░░░░░░░░░░` | 0.4% |
+| `PowerShell` | `░░░░░░░░░░` | 0.2% |
 | `Shell` | `░░░░░░░░░░` | 0.2% |
 
 ---
@@ -161,12 +161,12 @@ GraspMind AI is a full-stack, AI-native study platform. Students upload PDFs, DO
 
 ### ⚡ Recent Public Activity
 
+- Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-03`</sub>
+- Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-03`</sub>
+- Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-03`</sub>
 - Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-02`</sub>
 - Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-03`</sub>
 - Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-02`</sub>
-- Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-02`</sub>
-- Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-02`</sub>
-- Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-03`</sub>
 
 ---
 
