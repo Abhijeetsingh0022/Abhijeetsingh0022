@@ -112,7 +112,7 @@ OsmosisDB is a high‑performance, transparent Layer 4 sidecar database proxy an
 
 GraspMind AI is a full-stack, AI-native study platform. Students upload PDFs, DOCX, PPTX, and notes; the platform indexes them via a multi-stage Retrieval-Augmented Generation (RAG) pipeline. They can then chat with their material, generate flashcards, take adaptive quizzes, build knowledge graphs, and track mastery.
 <br/>
-<sub>⚙ TypeScript &nbsp; ⭐ 1 &nbsp; ⑂ 0 &nbsp; · &nbsp; 6 mos ago</sub>
+<sub>⚙ TypeScript &nbsp; ⭐ 1 &nbsp; ⑂ 0 &nbsp; · &nbsp; 7 mos ago</sub>
 
 </td>
 </tr>
@@ -161,7 +161,7 @@ GraspMind AI is a full-stack, AI-native study platform. Students upload PDFs, DO
 
 ### ⚡ Recent Public Activity
 
-- Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-03`</sub>
+- Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-18`</sub>
 - Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-03`</sub>
 - Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-03`</sub>
 - Pushed new commits to [Myntox-official/flipverse](https://github.com/Myntox-official/flipverse) · <sub>`2026-12-03`</sub>
